@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Frequently asked questions about ArtisanHub — booking, payments, cancellations, and more.">
+  <meta property="og:title" content="FAQ - ArtisanHub">
+  <meta property="og:description" content="Find answers to common questions about our platform.">
+
+  <meta property="og:type" content="website">
+  <meta name="twitter:card" content="summary">
+  <link rel="canonical" href="https://artisanhub.com/faq.html">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "FAQ - ArtisanHub",
+    "description": "Frequently asked questions about ArtisanHub — booking, payments, cancellations, and more.",
+    "isPartOf": { "@type": "WebSite", "name": "ArtisanHub", "url": "https://artisanhub.com" }
+  }
+  </script>
+
+  <title>FAQ - ArtisanHub</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    .faq-hero { background: linear-gradient(135deg, #EEF2FF 0%, #E0E7FF 100%); padding: 140px 0 60px; text-align: center; }
+    .faq-hero h1 { font-size: clamp(2.5rem, 6vw, 4rem); margin-bottom: 1rem; }
+    .faq-hero p { color: var(--color-text-muted); max-width: 600px; margin: 0 auto; font-size: 1.125rem; }
+    .faq-list { max-width: 720px; margin: 0 auto; }
+    .faq-item { border: 1px solid var(--color-border); border-radius: var(--radius-md); margin-bottom: 0.75rem; overflow: hidden; background: #fff; transition: var(--transition); }
+    .faq-item:hover { border-color: var(--color-accent-light); }
+    .faq-question { width: 100%; padding: 1.25rem 1.5rem; background: none; border: none; cursor: pointer; display: flex; justify-content: space-between; align-items: center; font-family: var(--font-heading); font-size: 1rem; font-weight: 600; color: var(--color-dark); text-align: left; gap: 1rem; }
+    .faq-question svg { width: 20px; height: 20px; flex-shrink: 0; transition: transform 0.3s ease; color: var(--color-accent-green); }
+    .faq-item.open .faq-question svg { transform: rotate(180deg); }
+    .faq-answer { max-height: 0; overflow: hidden; transition: max-height 0.3s ease, padding 0.3s ease; padding: 0 1.5rem; }
+    .faq-item.open .faq-answer { max-height: 300px; padding: 0 1.5rem 1.25rem; }
+    .faq-answer p { color: var(--color-text-muted); font-size: 0.9375rem; line-height: 1.7; margin: 0; }
+    @media (max-width: 768px) { .faq-question { font-size: 0.9375rem; padding: 1rem 1.25rem; } .faq-item.open .faq-answer { padding: 0 1.25rem 1rem; } }
+  </style>
+</head>
+<body>
+
+  <header class="site-header" id="site-header">
+    <div class="container-custom header-inner">
+      <a href="index.html" class="nav-logo">
+        <span class="nav-logo-text">Artisan<span>Hub</span></span>
+      </a>
+      <nav class="desktop-nav">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="browse.html" class="nav-link">Browse Artisans</a>
+        <a href="service.html" class="nav-link">Services</a>
+        <a href="about.html" class="nav-link">About</a>
+        <a href="contact.html" class="nav-link">Contact</a>
+      </nav>
+      <div class="desktop-auth">
+        <a href="signin.html" class="nav-signin">Sign In</a>
+        <a href="register.html" class="nav-cta">Get Started <svg width="14" height="14" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M17 8l4 4m0 0l-4 4m4-4H3"/></svg></a>
+      </div>
+      <button class="mobile-menu-btn" onclick="toggleMobileMenu()" aria-label="Toggle menu">
+        <span class="burger" id="burger"><span>&nbsp;</span><span>&nbsp;</span><span>&nbsp;</span></span>
+      </button>
+    </div>
+    <div class="mobile-menu" id="mobile-menu">
+      <div class="mobile-menu-inner">
+        <a href="index.html" class="mobile-link">Home</a>
+        <a href="browse.html" class="mobile-link">Browse Artisans</a>
+        <a href="service.html" class="mobile-link">Services</a>
+        <a href="about.html" class="mobile-link">About</a>
+        <a href="contact.html" class="mobile-link">Contact</a>
+        <div class="mobile-auth">
+          <a href="signin.html" class="mobile-signin">Sign In</a>
+          <a href="register.html" class="mobile-cta">Get Started</a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <div class="faq-hero">
+      <div class="container-custom">
+        <h1>Frequently Asked Questions</h1>
+        <p>Find answers to common questions about booking, payments, cancellations, and more.</p>
+      </div>
+    </div>
+
+    <section class="section section-white">
+      <div class="container-custom">
+        <div class="faq-list">
+
+          <div class="faq-item">
+            <button class="faq-question" onclick="toggleFaq(this)">
+              How do I book an artisan?
+              <svg fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M19 9l-7 7-7-7"/></svg>
+            </button>
+            <div class="faq-answer"><p>Simply browse our list of verified artisans, choose the professional that fits your needs, and click "Book Now." You'll be connected directly to schedule your service.</p></div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-question" onclick="toggleFaq(this)">
+              Are the artisans verified?
+              <svg fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M19 9l-7 7-7-7"/></svg>
+            </button>
+            <div class="faq-answer"><p>Yes. Every artisan on our platform undergoes a thorough verification process including identity checks, background screening, and skill assessments before they can offer services.</p></div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-question" onclick="toggleFaq(this)">
+              How are payments handled?
+              <svg fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M19 9l-7 7-7-7"/></svg>
+            </button>
+            <div class="faq-answer"><p>Payments are processed securely through our platform. You can pay via bank transfer, card, or mobile money. Funds are released to the artisan only after you confirm the job is complete.</p></div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-question" onclick="toggleFaq(this)">
+              Can I cancel a booking?
+              <svg fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M19 9l-7 7-7-7"/></svg>
+            </button>
+            <div class="faq-answer"><p>Yes. You can cancel a booking up to 24 hours before the scheduled time at no charge. Late cancellations may incur a small fee to compensate the artisan for their time.</p></div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-question" onclick="toggleFaq(this)">
+              What if I'm not satisfied with the work?
+              <svg fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M19 9l-7 7-7-7"/></svg>
+            </button>
+            <div class="faq-answer"><p>Your satisfaction is our priority. If you're not happy with the work, contact our support team within 48 hours and we'll help resolve the issue. We offer a quality guarantee on all completed jobs.</p></div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-question" onclick="toggleFaq(this)">
+              How do I join as an artisan?
+              <svg fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M19 9l-7 7-7-7"/></svg>
+            </button>
+            <div class="faq-answer"><p>Click "Get Started" or "Join as an Artisan" and complete the registration form. Our team will review your application, verify your credentials, and onboard you to start receiving bookings.</p></div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-question" onclick="toggleFaq(this)">
+              Is my personal information safe?
+              <svg fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M19 9l-7 7-7-7"/></svg>
+            </button>
+            <div class="faq-answer"><p>Absolutely. We use industry-standard encryption and security practices to protect your data. Your personal information is never shared with third parties without your explicit consent.</p></div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-question" onclick="toggleFaq(this)">
+              What areas do you serve?
+              <svg fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M19 9l-7 7-7-7"/></svg>
+            </button>
+            <div class="faq-answer"><p>We currently serve Lagos, Nigeria, with plans to expand to other major cities across the country. Check back soon for updates on new locations.</p></div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <section class="cta-section">
+      <div class="bg-grid"></div>
+      <div class="container-custom">
+        <div class="cta-content">
+          <h2 class="cta-title">Still Have Questions?</h2>
+          <p class="cta-subtitle">Reach out to our support team and we'll get back to you within 24 hours.</p>
+          <div class="cta-actions">
+            <a href="contact.html" class="btn-white">Contact Us <svg fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"/></svg></a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer"></footer>
+
+  <div class="cookie-consent" id="cookie-consent">
+    <div class="container-custom">
+      <p>We use cookies to improve your experience. By using ArtisanHub, you agree to our <a href="privacy.html">Privacy Policy</a>.</p>
+      <div class="cookie-consent-actions">
+        <button class="cookie-btn cookie-btn-decline" onclick="declineCookies()">Decline</button>
+        <button class="cookie-btn cookie-btn-accept" onclick="acceptCookies()">Accept</button>
+      </div>
+    </div>
+  </div>
+
+  <button class="scroll-top" id="scroll-top" aria-label="Scroll to top">
+    <svg fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M5 10l7-7m0 0l7 7m-7-7v18"/></svg>
+  </button>
+
+  <script src="script.js"></script>
+  <script>function toggleFaq(btn){btn.closest('.faq-item').classList.toggle('open');}</script>
+</body>
+</html>

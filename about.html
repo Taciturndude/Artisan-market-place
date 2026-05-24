@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Learn about ArtisanHub — our mission to connect you with trusted, verified artisans and skilled workers.">
+  <meta property="og:title" content="About Us - ArtisanHub">
+  <meta property="og:description" content="Connecting you with trusted artisans and skilled workers. Quality service, guaranteed.">
+
+  <meta property="og:type" content="website">
+  <meta name="twitter:card" content="summary">
+  <link rel="canonical" href="https://artisanhub.com/about.html">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "About Us - ArtisanHub",
+    "description": "Learn about ArtisanHub — our mission to connect you with trusted, verified artisans and skilled workers.",
+    "isPartOf": { "@type": "WebSite", "name": "ArtisanHub", "url": "https://artisanhub.com" }
+  }
+  </script>
+
+  <title>About Us - ArtisanHub</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    .about-hero {
+      background: linear-gradient(135deg, #EEF2FF 0%, #E0E7FF 100%);
+      padding: 140px 0 80px;
+      text-align: center;
+    }
+    .about-hero h1 { font-size: clamp(2.5rem, 6vw, 4rem); margin-bottom: 1rem; }
+    .about-hero p { color: var(--color-text-muted); max-width: 600px; margin: 0 auto; font-size: 1.125rem; }
+    .about-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 4rem; align-items: center; }
+    .about-grid img { width: 100%; border-radius: 24px; box-shadow: var(--shadow-lg); }
+    .about-grid h2 { font-size: 2rem; margin-bottom: 1rem; }
+    .about-grid p { color: var(--color-text-muted); line-height: 1.7; margin-bottom: 1rem; }
+    .values-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.5rem; }
+    .value-card { background: #fff; border: 1px solid var(--color-border); border-radius: var(--radius-md); padding: 2rem; text-align: center; transition: var(--transition); }
+    .value-card:hover { transform: translateY(-4px); box-shadow: var(--shadow-md); }
+    .value-icon { font-size: 2.5rem; margin-bottom: 1rem; }
+    .value-card h3 { font-size: 1.125rem; margin-bottom: 0.5rem; }
+    .value-card p { font-size: 0.875rem; color: var(--color-text-muted); }
+    .team-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 2rem; }
+    .team-card { text-align: center; padding: 2rem; background: var(--color-secondary-bg); border-radius: var(--radius-md); border: 1px solid var(--color-border); transition: var(--transition); }
+    .team-card:hover { transform: translateY(-4px); box-shadow: var(--shadow-md); background: #fff; }
+    .team-avatar { width: 80px; height: 80px; border-radius: 50%; background: linear-gradient(135deg, var(--color-dark), var(--color-accent-green)); margin: 0 auto 1rem; display: flex; align-items: center; justify-content: center; color: #fff; font-size: 1.5rem; font-weight: 700; }
+    .team-card h4 { font-size: 1rem; margin-bottom: 0.25rem; }
+    .team-card span { font-size: 0.8125rem; color: var(--color-accent-green); font-weight: 600; }
+    .team-card p { font-size: 0.875rem; color: var(--color-text-muted); margin-top: 0.75rem; }
+    @media (max-width: 1024px) { .about-grid { grid-template-columns: 1fr; gap: 2rem; } .about-grid img { order: -1; max-height: 300px; object-fit: cover; } .values-grid { grid-template-columns: 1fr 1fr; } .team-grid { grid-template-columns: 1fr 1fr; } }
+    @media (max-width: 768px) { .values-grid { grid-template-columns: 1fr; } .team-grid { grid-template-columns: 1fr; } }
+  </style>
+</head>
+<body>
+
+  <header class="site-header" id="site-header">
+    <div class="container-custom header-inner">
+      <a href="index.html" class="nav-logo">
+        <span class="nav-logo-text">Artisan<span>Hub</span></span>
+      </a>
+      <nav class="desktop-nav">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="browse.html" class="nav-link">Browse Artisans</a>
+        <a href="service.html" class="nav-link">Services</a>
+        <a href="about.html" class="nav-link active">About</a>
+        <a href="contact.html" class="nav-link">Contact</a>
+      </nav>
+      <div class="desktop-auth">
+        <a href="signin.html" class="nav-signin">Sign In</a>
+        <a href="register.html" class="nav-cta">Get Started <svg width="14" height="14" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M17 8l4 4m0 0l-4 4m4-4H3"/></svg></a>
+      </div>
+      <button class="mobile-menu-btn" onclick="toggleMobileMenu()" aria-label="Toggle menu">
+        <span class="burger" id="burger"><span>&nbsp;</span><span>&nbsp;</span><span>&nbsp;</span></span>
+      </button>
+    </div>
+    <div class="mobile-menu" id="mobile-menu">
+      <div class="mobile-menu-inner">
+        <a href="index.html" class="mobile-link">Home</a>
+        <a href="browse.html" class="mobile-link">Browse Artisans</a>
+        <a href="service.html" class="mobile-link">Services</a>
+        <a href="about.html" class="mobile-link">About</a>
+        <a href="contact.html" class="mobile-link">Contact</a>
+        <div class="mobile-auth">
+          <a href="signin.html" class="mobile-signin">Sign In</a>
+          <a href="register.html" class="mobile-cta">Get Started</a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <div class="about-hero">
+      <div class="container-custom">
+        <h1>About ArtisanHub</h1>
+        <p>We're on a mission to connect people with trusted, skilled artisans who bring quality and care to every job.</p>
+      </div>
+    </div>
+
+    <section class="section section-white">
+      <div class="container-custom">
+        <div class="about-grid">
+          <div>
+            <h2>Our Story</h2>
+            <p>ArtisanHub was founded to solve a simple problem — finding reliable, skilled artisans nearby was frustrating, time-consuming, and often unreliable. We built a platform that connects verified professionals with people who need quality work done.</p>
+            <p>From skilled electricians and plumbers to creative designers and craftsmen, we've curated a network of the best talent. Every artisan is vetted, reviewed, and ready to deliver exceptional results.</p>
+          </div>
+          <img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?w=800&q=80" alt="Our team" loading="lazy">
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-surface">
+      <div class="container-custom">
+        <div class="section-header">
+          <span class="section-badge section-badge-accent">Our Values</span>
+          <h2 class="section-title">What We Stand For</h2>
+          <p class="section-subtitle">Every decision we make is guided by our core principles.</p>
+        </div>
+        <div class="values-grid">
+          <div class="value-card">
+            <div class="value-icon">🛡️</div>
+            <h3>Trust & Safety</h3>
+            <p>Every artisan is thoroughly vetted. Your safety and peace of mind come first.</p>
+          </div>
+          <div class="value-card">
+            <div class="value-icon">⭐</div>
+            <h3>Quality Craftsmanship</h3>
+            <p>We only work with artisans who take pride in their work and deliver excellence.</p>
+          </div>
+          <div class="value-card">
+            <div class="value-icon">🤝</div>
+            <h3>Fair Partnership</h3>
+            <p>We believe in fair compensation and transparent relationships with our artisans.</p>
+          </div>
+          <div class="value-card">
+            <div class="value-icon">💡</div>
+            <h3>Innovation</h3>
+            <p>Using technology to make finding and booking artisans seamless and efficient.</p>
+          </div>
+          <div class="value-card">
+            <div class="value-icon">🌍</div>
+            <h3>Community</h3>
+            <p>Building a community where skilled professionals and customers thrive together.</p>
+          </div>
+          <div class="value-card">
+            <div class="value-icon">🔒</div>
+            <h3>Privacy</h3>
+            <p>Your personal information is always protected and never shared without consent.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-white">
+      <div class="container-custom">
+        <div class="section-header">
+          <span class="section-badge section-badge-primary">Our Team</span>
+          <h2 class="section-title">Meet the People Behind ArtisanHub</h2>
+          <p class="section-subtitle">A passionate team dedicated to transforming the artisan experience.</p>
+        </div>
+        <div class="team-grid">
+          <div class="team-card">
+            <div class="team-avatar">KO</div>
+            <h4>Kunle Ogunleye</h4>
+            <span>Founder & CEO</span>
+            <p>Visionary leader with 15+ years in the skilled trades industry.</p>
+          </div>
+          <div class="team-card">
+            <div class="team-avatar">TA</div>
+            <h4>Tosin Adebayo</h4>
+            <span>Head of Operations</span>
+            <p>Ensuring every booking runs smoothly from start to finish.</p>
+          </div>
+          <div class="team-card">
+            <div class="team-avatar">CE</div>
+            <h4>Chioma Eze</h4>
+            <span>Community Manager</span>
+            <p>Building strong relationships with our artisan community.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="cta-section">
+      <div class="bg-grid"></div>
+      <div class="container-custom">
+        <div class="cta-content">
+          <h2 class="cta-title">Ready to Get Started?</h2>
+          <p class="cta-subtitle">Join thousands of satisfied customers who found their perfect artisan.</p>
+          <div class="cta-actions">
+            <a href="browse.html" class="btn-white">Find an Artisan <svg fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"/></svg></a>
+            <a href="register.html" class="btn-outline-light">Join as an Artisan</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer"></footer>
+
+  <div class="cookie-consent" id="cookie-consent">
+    <div class="container-custom">
+      <p>We use cookies to improve your experience. By using ArtisanHub, you agree to our <a href="privacy.html">Privacy Policy</a>.</p>
+      <div class="cookie-consent-actions">
+        <button class="cookie-btn cookie-btn-decline" onclick="declineCookies()">Decline</button>
+        <button class="cookie-btn cookie-btn-accept" onclick="acceptCookies()">Accept</button>
+      </div>
+    </div>
+  </div>
+
+  <button class="scroll-top" id="scroll-top" aria-label="Scroll to top">
+    <svg fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M5 10l7-7m0 0l7 7m-7-7v18"/></svg>
+  </button>
+
+  <script src="script.js"></script>
+</body>
+</html>

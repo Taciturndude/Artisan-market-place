@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="View artisan profile, ratings, reviews, and work samples on ArtisanHub.">
+  <meta property="og:title" content="Artisan Profile - ArtisanHub">
+  <meta property="og:description" content="View detailed artisan profile with ratings, reviews, and work samples.">
+
+  <meta property="og:type" content="website">
+  <meta name="twitter:card" content="summary">
+  <link rel="canonical" href="https://artisanhub.com/profile.html">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "Artisan Profile - ArtisanHub",
+    "description": "View detailed artisan profile with ratings, reviews, and work samples.",
+    "isPartOf": { "@type": "WebSite", "name": "ArtisanHub", "url": "https://artisanhub.com" }
+  }
+  </script>
+
+  <title>James Okafor - Electrician - ArtisanHub</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    .profile-header { background: linear-gradient(135deg, #EEF2FF 0%, #E0E7FF 100%); padding: 140px 0 60px; }
+    .profile-top { display: grid; grid-template-columns: auto 1fr; gap: 2.5rem; align-items: start; }
+    .profile-avatar { width: 140px; height: 140px; border-radius: 50%; object-fit: cover; border: 4px solid #fff; box-shadow: var(--shadow-lg); }
+    .profile-info h1 { font-size: 2.25rem; margin-bottom: 0.5rem; }
+    .profile-trade { font-size: 1.125rem; color: var(--color-accent-green); font-weight: 600; margin-bottom: 0.75rem; display: flex; align-items: center; gap: 0.5rem; }
+    .profile-meta { display: flex; gap: 1.5rem; flex-wrap: wrap; margin-bottom: 1rem; }
+    .profile-meta span { font-size: 0.9375rem; color: var(--color-text-muted); display: flex; align-items: center; gap: 0.375rem; }
+    .profile-meta svg { width: 18px; height: 18px; }
+    .profile-actions { display: flex; gap: 0.75rem; flex-wrap: wrap; margin-top: 1.25rem; }
+    .profile-body { display: grid; grid-template-columns: 2fr 1fr; gap: 2.5rem; }
+    .profile-section { margin-bottom: 2.5rem; }
+    .profile-section h2 { font-size: 1.375rem; margin-bottom: 1rem; padding-bottom: 0.5rem; border-bottom: 1px solid var(--color-border); }
+    .profile-section p { color: var(--color-text-muted); line-height: 1.7; }
+    .skills-list { display: flex; flex-wrap: wrap; gap: 0.5rem; }
+    .skill-tag { background: var(--color-secondary-bg); border: 1px solid var(--color-border); padding: 0.375rem 0.875rem; border-radius: 100px; font-size: 0.8125rem; font-weight: 500; }
+    .review-card { background: var(--color-secondary-bg); border: 1px solid var(--color-border); border-radius: var(--radius-md); padding: 1.25rem; margin-bottom: 1rem; transition: var(--transition); }
+    .review-card:hover { background: #fff; }
+    .review-header { display: flex; justify-content: space-between; align-items: center; margin-bottom: 0.75rem; }
+    .review-author { display: flex; align-items: center; gap: 0.75rem; }
+    .review-avatar { width: 36px; height: 36px; border-radius: 50%; background: var(--color-dark); color: #fff; display: flex; align-items: center; justify-content: center; font-size: 0.75rem; font-weight: 700; }
+    .review-name { font-weight: 600; font-size: 0.9375rem; }
+    .review-date { font-size: 0.8125rem; color: var(--color-text-muted); }
+    .review-stars { display: flex; gap: 2px; }
+    .review-stars svg { width: 14px; height: 14px; color: #F59E0B; }
+    .review-text { font-size: 0.9375rem; color: var(--color-text-muted); line-height: 1.6; }
+    .sidebar-card { background: #fff; border: 1px solid var(--color-border); border-radius: var(--radius-md); padding: 1.5rem; margin-bottom: 1.5rem; }
+    .sidebar-card h3 { font-size: 1rem; margin-bottom: 1rem; }
+    .price-display { font-size: 1.75rem; font-weight: 800; color: var(--color-dark); margin-bottom: 0.25rem; }
+    .price-label { font-size: 0.8125rem; color: var(--color-text-muted); margin-bottom: 1.25rem; }
+    .availability-dot { width: 8px; height: 8px; border-radius: 50%; display: inline-block; margin-right: 0.5rem; }
+    .available { background: #22c55e; }
+    .gallery-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 0.75rem; }
+    .gallery-grid img { width: 100%; height: 120px; object-fit: cover; border-radius: 12px; cursor: pointer; transition: transform 0.3s; }
+    .gallery-grid img:hover { transform: scale(1.05); }
+    @media (max-width: 1024px) { .profile-body { grid-template-columns: 1fr; } .profile-top { grid-template-columns: 1fr; text-align: center; } .profile-avatar { margin: 0 auto; } .profile-meta { justify-content: center; } .profile-actions { justify-content: center; } }
+    @media (max-width: 768px) { .gallery-grid { grid-template-columns: repeat(2, 1fr); } }
+  </style>
+</head>
+<body>
+
+  <header class="site-header" id="site-header">
+    <div class="container-custom header-inner">
+      <a href="index.html" class="nav-logo">
+        <span class="nav-logo-text">Artisan<span>Hub</span></span>
+      </a>
+      <nav class="desktop-nav">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="browse.html" class="nav-link active">Browse Artisans</a>
+        <a href="service.html" class="nav-link">Services</a>
+        <a href="about.html" class="nav-link">About</a>
+        <a href="contact.html" class="nav-link">Contact</a>
+      </nav>
+      <div class="desktop-auth">
+        <a href="signin.html" class="nav-signin">Sign In</a>
+        <a href="register.html" class="nav-cta">Get Started <svg width="14" height="14" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M17 8l4 4m0 0l-4 4m4-4H3"/></svg></a>
+      </div>
+      <button class="mobile-menu-btn" onclick="toggleMobileMenu()" aria-label="Toggle menu">
+        <span class="burger" id="burger"><span>&nbsp;</span><span>&nbsp;</span><span>&nbsp;</span></span>
+      </button>
+    </div>
+    <div class="mobile-menu" id="mobile-menu">
+      <div class="mobile-menu-inner">
+        <a href="index.html" class="mobile-link">Home</a>
+        <a href="browse.html" class="mobile-link">Browse Artisans</a>
+        <a href="service.html" class="mobile-link">Services</a>
+        <a href="about.html" class="mobile-link">About</a>
+        <a href="contact.html" class="mobile-link">Contact</a>
+        <div class="mobile-auth">
+          <a href="signin.html" class="mobile-signin">Sign In</a>
+          <a href="register.html" class="mobile-cta">Get Started</a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <div class="profile-header">
+      <div class="container-custom">
+        <div class="profile-top">
+          <img src="https://images.unsplash.com/photo-1613665813446-82a78c468a1d?w=280&q=80" alt="James Okafor" class="profile-avatar" loading="lazy">
+          <div class="profile-info">
+            <h1>James Okafor</h1>
+            <div class="profile-trade">⚡ Electrician</div>
+            <div class="profile-meta">
+              <span><svg fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/></svg> Lagos Island</span>
+              <span><svg fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"/></svg> 5 years experience</span>
+              <span><svg fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"/></svg> Verified</span>
+              <span><svg fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg> 4.9 (128 reviews)</span>
+            </div>
+            <div class="profile-actions">
+              <a href="#" class="btn-primary" onclick="alert('Booking feature coming soon!')">Book Now</a>
+              <a href="#" class="btn-outline" onclick="alert('Message feature coming soon!')">Send Message</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <section class="section section-white">
+      <div class="container-custom">
+        <div class="profile-body">
+          <div>
+            <div class="profile-section">
+              <h2>About Me</h2>
+              <p>I am a fully licensed and experienced electrician with over 5 years of hands-on experience in residential and commercial electrical installations, repairs, and maintenance. I specialize in wiring, smart home automation, troubleshooting, and safety inspections. Every job I do is backed by a commitment to quality, safety, and customer satisfaction.</p>
+            </div>
+
+            <div class="profile-section">
+              <h2>Skills & Specialties</h2>
+              <div class="skills-list">
+                <span class="skill-tag">Electrical Wiring</span>
+                <span class="skill-tag">Smart Home Installation</span>
+                <span class="skill-tag">Troubleshooting</span>
+                <span class="skill-tag">Lighting Installation</span>
+                <span class="skill-tag">Safety Inspections</span>
+                <span class="skill-tag">Circuit Repairs</span>
+                <span class="skill-tag">Generator Connection</span>
+                <span class="skill-tag">Inverter Installation</span>
+              </div>
+            </div>
+
+            <div class="profile-section">
+              <h2>Work Samples</h2>
+              <div class="gallery-grid">
+                <img src="https://images.unsplash.com/photo-1613665813446-82a78c468a1d?w=400&q=80" alt="Work sample" loading="lazy">
+                <img src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=400&q=80" alt="Work sample" loading="lazy">
+                <img src="https://images.unsplash.com/photo-1621905252507-b35492cc74b4?w=400&q=80" alt="Work sample" loading="lazy">
+                <img src="https://images.unsplash.com/photo-1581578731548-c64695cc6952?w=400&q=80" alt="Work sample" loading="lazy">
+                <img src="https://images.unsplash.com/photo-1504148455328-c376907d081c?w=400&q=80" alt="Work sample" loading="lazy">
+                <img src="https://images.unsplash.com/photo-1621905251187-02f0e3adc3c1?w=400&q=80" alt="Work sample" loading="lazy">
+              </div>
+            </div>
+
+            <div class="profile-section">
+              <h2>Reviews (128)</h2>
+              <div class="review-card">
+                <div class="review-header">
+                  <div class="review-author">
+                    <div class="review-avatar">SJ</div>
+                    <div>
+                      <div class="review-name">Sarah Johnson</div>
+                      <div class="review-date">2 weeks ago</div>
+                    </div>
+                  </div>
+                  <div class="review-stars">
+                    <svg fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+                    <svg fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+                    <svg fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+                    <svg fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+                    <svg fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+                  </div>
+                </div>
+                <p class="review-text">"James did an excellent job rewiring our entire home. Professional, punctual, and very knowledgeable. Highly recommended!"</p>
+              </div>
+              <div class="review-card">
+                <div class="review-header">
+                  <div class="review-author">
+                    <div class="review-avatar">MC</div>
+                    <div>
+                      <div class="review-name">Michael Chen</div>
+                      <div class="review-date">1 month ago</div>
+                    </div>
+                  </div>
+                  <div class="review-stars">
+                    <svg fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+                    <svg fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+                    <svg fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+                    <svg fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+                    <svg fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+                  </div>
+                </div>
+                <p class="review-text">"Installed a complete smart home system for me. The work was clean, on time, and within budget. Will definitely hire again."</p>
+              </div>
+            </div>
+          </div>
+
+          <div>
+            <div class="sidebar-card">
+              <h3>Pricing</h3>
+              <div class="price-display">From ₦5,000</div>
+              <div class="price-label">per hour / per job</div>
+              <a href="#" class="btn-primary" style="width:100%; justify-content:center;" onclick="alert('Booking feature coming soon!')">Book Now</a>
+            </div>
+            <div class="sidebar-card">
+              <h3>Availability</h3>
+              <p><span class="availability-dot available"></span> Available now</p>
+              <p style="font-size:0.875rem; color: var(--color-text-muted); margin-top:0.5rem;">Mon – Fri: 8am – 6pm<br>Sat: 9am – 4pm</p>
+            </div>
+            <div class="sidebar-card">
+              <h3>Location</h3>
+              <p style="font-size:0.9375rem;">Lagos Island, Lagos<br>Nigeria</p>
+              <p style="font-size:0.8125rem; color: var(--color-text-muted); margin-top:0.5rem;">Serves within 20km radius</p>
+            </div>
+            <div class="sidebar-card">
+              <h3>Member Since</h3>
+              <p style="font-size:0.9375rem;">January 2024</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer"></footer>
+
+  <div class="cookie-consent" id="cookie-consent">
+    <div class="container-custom">
+      <p>We use cookies to improve your experience. By using ArtisanHub, you agree to our <a href="privacy.html">Privacy Policy</a>.</p>
+      <div class="cookie-consent-actions">
+        <button class="cookie-btn cookie-btn-decline" onclick="declineCookies()">Decline</button>
+        <button class="cookie-btn cookie-btn-accept" onclick="acceptCookies()">Accept</button>
+      </div>
+    </div>
+  </div>
+  <button class="scroll-top" id="scroll-top" aria-label="Scroll to top">
+    <svg fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M5 10l7-7m0 0l7 7m-7-7v18"/></svg>
+  </button>
+
+  <script src="script.js"></script>
+</body>
+</html>
